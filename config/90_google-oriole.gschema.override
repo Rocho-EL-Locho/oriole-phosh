@@ -1,0 +1,4 @@
+# Pixel 6 (oriole): simpledrm reports a wrong panel size (285x635 mm),
+# Stevia's auto scaling would squash the keyboard - turn it off.
+[mobi.phosh.osk]
+scaling=[]
